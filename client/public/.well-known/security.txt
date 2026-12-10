@@ -1,0 +1,4 @@
+Contact: mailto:mateushenrique6968@gmail.com
+Expires: 2027-12-31T23:59:59.000Z
+Canonical: https://theeussx.online/.well-known/security.txt
+Preferred-Languages: pt-BR, en

@@ -1,0 +1,26 @@
+{
+  "origin": "https://theeussx.online",
+  "siteName": "Theeussx",
+  "locale": "pt_BR",
+  "socialImage": "/media/compartilhamento.jpg",
+  "routes": [
+    {
+      "pathname": "/",
+      "title": "Mateus Henrique · Desenvolvimento Web e Automações | Theeussx",
+      "description": "Mateus Henrique, desenvolvedor web e de automações em Pernambuco. Explore projetos, código aberto e serviços para sites, sistemas e integrações.",
+      "type": "website",
+      "indexable": true
+    },
+    {
+      "pathname": "/privacidade",
+      "title": "Política de privacidade | Theeussx",
+      "description": "Como o portfólio Theeussx trata informações quando você entra em contato ou usa este site.",
+      "type": "article",
+      "indexable": true
+    }
+  ],
+  "notFound": {
+    "title": "Página não encontrada | Theeussx",
+    "description": "A página solicitada não foi encontrada no portfólio Theeussx."
+  }
+}

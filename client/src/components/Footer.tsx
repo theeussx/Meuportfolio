@@ -37,6 +37,7 @@ export default function Footer() {
             <a href={`mailto:${identity.email}`}>
               E-mail <ArrowUpRight size={13} aria-hidden="true" />
             </a>
+            <a href="/privacidade">{t.privacy}</a>
           </div>
         </div>
         <div className="footer-bottom">

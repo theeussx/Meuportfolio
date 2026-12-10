@@ -257,7 +257,7 @@ export default function Contact({ preset }: { preset: QuotePreset | null }) {
             )}
           </form>
           <p className="privacy-note" id="privacidade">
-            {copy.privacy}
+            {copy.privacy} <a href="/privacidade">{t.privacy}</a>.
           </p>
         </Reveal>
       </div>
