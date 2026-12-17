@@ -92,7 +92,7 @@ export const projects: readonly Project[] = [
     links: [],
     media: [
       {
-        src: "https://raw.githubusercontent.com/theeussx/Wardfleets/refs/heads/main/docs/screenshots/dashboard.png",
+        src: "/media/dashboard.png",
         width: 1200,
         height: 630,
         alt: {
