@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowUpRight, Github, MapPin } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Github, Instagram, MapPin } from "lucide-react";
 import { identity } from "@/content/portfolio";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useTheme } from "@/contexts/ThemeContext";
@@ -7,13 +7,12 @@ import Reveal from "@/components/motion/Reveal";
 export default function Hero() {
   const { t } = useLanguage();
   const { theme } = useTheme();
-  const portraitBase =
-    theme === "light" ? "/media/mateus-light" : "/media/mateus";
+  const portraitBase = theme === "light" ? "/media/mateus-light" : "/media/mateus";
 
   return (
     <section id="inicio" className="shell hero" aria-labelledby="hero-title">
       <Reveal className="hero-body" delay={40}>
-        <p className="eyebrow hero-role">{t.role}</p>
+          <p className="eyebrow hero-role">{t.role}</p>
         <h1 id="hero-title">
           {t.heroHeading[0]}
           <br />
@@ -30,16 +29,30 @@ export default function Hero() {
             <ArrowUpRight size={18} aria-hidden="true" />
           </a>
         </div>
-        <a
-          className="link hero-github"
-          href={identity.github}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Github size={17} aria-hidden="true" />
-          GitHub <span aria-hidden="true">/</span> {identity.brand}
-          <ArrowUpRight size={14} aria-hidden="true" />
-        </a>
+        <div className="hero-socials">
+          <a
+            className="link hero-github"
+            href={identity.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`GitHub: ${identity.brand}`}
+          >
+            <Github size={17} aria-hidden="true" />
+            GitHub <span aria-hidden="true">/</span> {identity.brand}
+            <ArrowUpRight size={14} aria-hidden="true" />
+          </a>
+          <a
+            className="link hero-instagram"
+            href={identity.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram: Theeussx"
+          >
+            <Instagram size={17} aria-hidden="true" />
+            Instagram <span aria-hidden="true">/</span> Theeussx_
+            <ArrowUpRight size={14} aria-hidden="true" />
+          </a>
+        </div>
       </Reveal>
       <Reveal className="portrait-reveal" delay={150}>
         <figure className="portrait">

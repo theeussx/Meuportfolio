@@ -422,7 +422,7 @@ html:not(.js) .site-nav {
 .hero-body.motion-reveal.motion-ready.is-visible .hero-actions {
   animation-delay: 210ms;
 }
-.hero-body.motion-reveal.motion-ready.is-visible .hero-github {
+.hero-body.motion-reveal.motion-ready.is-visible .hero-socials {
   animation-delay: 280ms;
 }
 @keyframes hero-stagger {
@@ -467,7 +467,14 @@ html:not(.js) .site-nav {
   gap: 0.65rem;
   margin-block: 1.55rem 1rem;
 }
-.hero-github {
+.hero-socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1.1rem;
+}
+.hero-github,
+.hero-instagram {
   gap: 0.52rem;
   color: var(--text-secondary);
   font-size: 0.85rem;

@@ -7,20 +7,9 @@ export const identity = {
   instagram: "https://instagram.com/theeussx_",
 } as const;
 
-export const navigation = [
-  "projetos",
-  "servicos",
-  "tecnologias",
-  "certificados",
-  "sobre",
-] as const;
+export const navigation = ["projetos", "servicos", "tecnologias"] as const;
 
-export const serviceIds = [
-  "web",
-  "systems",
-  "automation",
-  "modernization",
-] as const;
+export const serviceIds = ["web", "systems", "automation", "modernization"] as const;
 export type ServiceId = (typeof serviceIds)[number];
 export type Language = "br" | "en";
 
@@ -42,13 +31,13 @@ export const languages = {
     switchToLight: "Mudar para o tema claro",
     switchToDark: "Mudar para o tema escuro",
     location: "Pernambuco, Brasil",
-    role: "Desenvolvedor web e automações",
+    role: "DESENVOLVEDOR WEB & AUTOMAÇÕES",
     heroHeading: ["Sites, sistemas", "e automações."],
     heroSummary:
-      "Sou Mateus Henrique. Desenvolvo interfaces e ferramentas para tornar tarefas do dia a dia mais simples.",
+      "Sou Mateus Henrique. Desenvolvo soluções digitais sob medida para transformar processos manuais em experiências simples, eficientes e fáceis de usar.",
     explore: "Explorar projetos",
-    talk: "Vamos conversar",
-    heroTalk: "Conversar",
+    talk: "Falar sobre um projeto",
+    heroTalk: "Falar sobre seu projeto",
     selected: "Projetos selecionados",
     workTitle: "Do código à interface.",
     workIntro:

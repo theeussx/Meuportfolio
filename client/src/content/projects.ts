@@ -85,53 +85,53 @@ export const projects: readonly Project[] = [
     },
   },
   {
-    id: "meuportfolio",
-    name: "Meuportfolio",
+    id: "wardfleets",
+    name: "Wardfleets",
     technologies: ["React", "TypeScript", "Vite", "Tailwind CSS"],
-    repository: "https://github.com/theeussx/Meuportfolio",
-    links: [{ kind: "live", url: "https://theeussx.online/" }],
+    repository: "https://github.com/theeussx/Wardfleets",
+    links: [],
     media: [
       {
-        src: "/media/compartilhamento.jpg",
+        src: "https://raw.githubusercontent.com/theeussx/Wardfleets/refs/heads/main/docs/screenshots/dashboard.png",
         width: 1200,
         height: 630,
         alt: {
-          br: "Imagem de apresentação do portfólio Meuportfolio com o título Sites, sistemas e automações.",
-          en: "Meuportfolio presentation image with the title Sites, sistemas e automações.",
+          br: "Imagem de apresentação do Wardfleets em operação.",
+          en: "Wardfleets presentation image showing the application in operation.",
         },
         caption: {
-          br: "Apresentação visual do portfólio de desenvolvimento web, sistemas e automações.",
-          en: "Visual introduction to the portfolio for web development, systems, and automations.",
+          br: "Apresentação visual do Wardfleets.",
+          en: "Visual introduction to the Wardfleets application.",
         },
       },
     ],
     copy: {
       br: {
-        category: "Portfólio · Projeto open source",
-        status: "Site publicado e código público",
-        summary: "Meu portfólio de desenvolvimento web, automações e sistemas.",
+        category: "Wardfleets · Projeto open source",
+        status: "Código aberto",
+        summary: "Wardfleets é um sistema de gerenciamento de frotas para pequenas empresas e autônomos.",
         context:
-          "O site reúne projetos, serviços, tecnologias, formação e formas de contato em uma experiência responsiva com suporte a tema claro e escuro e conteúdo em português e inglês.",
+          "Plataforma web para gerenciamento de frotas, voltada a pequenas empresas e profissionais autônomos.",
         contribution:
-          "Planejei e implementei a interface, os componentes reutilizáveis, a navegação por seções e a apresentação dos projetos de código aberto.",
+          "O estudo de caso será detalhado junto com as imagens e informações oficiais do produto.",
         features: [
-          "Seções de projetos, serviços, tecnologias, sobre e contato.",
-          "Tema claro/escuro, internacionalização e navegação responsiva.",
-          "Galeria de projetos, certificados e links para código e demonstrações.",
+          "Gestão de frota para pequenas empresas e profissionais autônomos.",
+          "Interface e funcionalidades detalhadas após inclusão das capturas do produto.",
+          "Consulte o repositório para informações atualizadas sobre implementação e recursos.",
         ],
       },
       en: {
-        category: "Portfolio · Open source project",
-        status: "Published site and public source",
-        summary: "My portfolio for web development, automations, and systems.",
+        category: "Wardfleets · Open source project",
+        status: "open source",
+        summary: "Wardfleets is a fleet management system for small businesses and freelancers.",
         context:
-          "The site brings together projects, services, technologies, education, and contact options in a responsive experience with light and dark themes and Portuguese and English content.",
+          "A web platform for fleet management, designed for small businesses and independent professionals.",
         contribution:
-          "I planned and implemented the interface, reusable components, section navigation, and presentation of open source projects.",
+          "The case study will be completed alongside official product details and screenshots.",
         features: [
-          "Project, services, technologies, about, and contact sections.",
-          "Light/dark theme, internationalization, and responsive navigation.",
-          "Project gallery, certificates, and links to source code and demos.",
+          "Fleet management for small businesses and independent professionals.",
+          "Interface and feature details will be added with product screenshots.",
+          "Check the repository for current implementation and feature information.",
         ],
       },
     },
